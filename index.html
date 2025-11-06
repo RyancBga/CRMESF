@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM R&R - ESF Viçosa</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+</head>
+<body>
+
+    <div id="login-page">
+        <div class="login-box">
+            <h1>CRM R&R</h1>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" value="lideresf@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" value="12345" required>
+                </div>
+                <button type="submit">Entrar</button>
+                <p id="login-error">Email ou senha inválidos.</p>
+            </form>
+        </div>
+    </div>
+    
+    <div id="crm-app">
+        <div class="container">
+            <aside class="sidebar">
+                <div>
+                    <div class="sidebar-header">CRM R&R</div>
+                    <nav>
+                        <ul>
+                            <li><a href="#" class="nav-link active" onclick="showPage('dashboard', this)">Dashboard</a></li>
+                            <li><a href="#" class="nav-link" onclick="showPage('colaboradores', this)">Colaboradores</a></li>
+                            <li><a href="#" class="nav-link" onclick="showPage('parceiros', this)">Parceiros</a></li>
+                            <li><a href="#" class="nav-link" onclick="showPage('projetos', this)">Projetos</a></li>
+                            <li><a href="#" class="nav-link" onclick="showPage('indicadores', this)">Indicadores</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <a id="logout-button" onclick="handleLogout()">Sair</a>
+            </aside>
+
+            <main class="main-content">
+
+                <section id="dashboard" class="page active">
+                    <div class="page-header">
+                        <h1>Dashboard Estratégico</h1>
+                        <div>
+                            <button class="export" onclick="exportarDashboardPDF()">Exportar .PDF</button>
+                            <span id="pdf-export-loading">Gerando PDF...</span>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-grid">
+                        <div class="card">
+                            <div class="card-title">Voluntários Ativos</div>
+                            <div class="card-value" id="card-voluntarios-valor">...</div>
+                        </div>
+                        <div class="card">
+                            <div class="card-title">Projetos em Andamento</div>
+                            <div class="card-value" id="card-projetos-valor">...</div>
+                        </div>
+                        <div class="card">
+                            <div class="card-title">Parceiros Institucionais</div>
+                            <div class="card-value" id="card-parceiros-valor">...</div>
+                        </div>
+                        <div class="card">
+                            <div class="card-title">Indicadores Registrados</div>
+                            <div class="card-value" id="card-indicadores-valor">...</div>
+                        </div>
+                    </div>
+
+                    <h2>Análise por Projeto (Valor Real vs. Meta)</h2>
+                    <div class="filtros-container">
+                        <div class="filtro-grupo" style="width: 100%;">
+                            <label for="filtro-dash-projeto">Selecionar Projeto para Análise</label>
+                            <select id="filtro-dash-projeto" onchange="atualizarDashboardCharts(); atualizarChartPeriodo();">
+                                </select>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid">
+                        <div class="chart-card">
+                            <h3>Engajamento (por Período)</h3>
+                            <canvas id="chartEngajamento"></canvas>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Custos (por Período)</h3>
+                            <canvas id="chartCustos"></canvas>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Impacto Social (por Período)</h3>
+                            <canvas id="chartImpacto"></canvas>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Avaliação (por Período)</h3>
+                            <canvas id="chartAvaliacao"></canvas>
+                        </div>
+                    </div>
+
+                    <h2>Distribuição do Valor Real (Todos Períodos)</h2>
+                     <div class="charts-grid">
+                        <div class="chart-card">
+                            <h3>Engajamento</h3>
+                            <canvas id="chartPieEngajamento"></canvas>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Custos</h3>
+                            <canvas id="chartPieCustos"></canvas>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Impacto Social</h3>
+                            <canvas id="chartPieImpacto"></canvas>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Avaliação</h3>
+                            <canvas id="chartPieAvaliacao"></canvas>
+                        </div>
+                    </div>
+                    
+                    <h2>Análise por Período (Todos Indicadores)</h2>
+                    <div class="filtros-container">
+                        <div class="filtro-grupo" style="width: 100%;">
+                            <label for="filtro-dash-periodo">Selecionar Período para Análise</label>
+                            <select id="filtro-dash-periodo" onchange="atualizarChartPeriodo()">
+                                <option value="">Selecione um período</option>
+                                </select>
+                        </div>
+                    </div>
+                    <div class="charts-grid">
+                         <div class="chart-card" style="grid-column: 1 / -1;"> <h3>Comparativo Valor Real vs. Meta</h3>
+                            <canvas id="chartPeriodoComparativo"></canvas>
+                        </div>
+                    </div>
+                    
+                </section>
+
+                <section id="colaboradores" class="page">
+                    <div class="page-header">
+                        <h1>Gestão de Colaboradores</h1>
+                        <button class="export" onclick="exportarColaboradoresCSV()">Exportar .CSV</button>
+                    </div>
+                    <button class="admin-only" onclick="prepararNovo('form-colaborador')">Adicionar Novo Colaborador</button>
+
+                    <form id="form-colaborador" class="form-section admin-only" style="display: none;">
+                        <h2 id="form-colaborador-titulo">Cadastrar Novo Colaborador</h2>
+                        <input type="hidden" id="colab-edit-id"> 
+                        <div class="form-group">
+                            <label for="colab-nome">Nome</label>
+                            <input type="text" id="colab-nome" placeholder="Nome completo do colaborador" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="colab-cargo">Cargo</label>
+                            <select id="colab-cargo" required>
+                                <option value="" disabled selected>Selecione um cargo</option>
+                                <option value="Assessor">Assessor</option>
+                                <option value="Diretor">Diretor</option>
+                                <option value="Vice Presidente">Vice Presidente</option>
+                                <option value="Presidente">Presidente</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="colab-projeto-select">Projeto</label>
+                            <select id="colab-projeto-select" required>
+                                <option value="" disabled selected>Selecione um projeto</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="colab-setor">Setor</label>
+                            <select id="colab-setor" required>
+                                <option value="" disabled selected>Selecione um setor</option>
+                                <option value="Comunicação">Comunicação</option>
+                                <option value="Geral">Geral</option>
+                                <option value="Qualidade">Qualidade</option>
+                                <option value="Recursos Humanos">Recursos Humanos</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="colab-admissao">Data de Admissão</label>
+                            <input type="date" id="colab-admissao" required>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit">Salvar Novo</button>
+                            <button type="button" class="secondary" onclick="cancelarEdicao('form-colaborador')">Cancelar</button>
+                        </div>
+                    </form>
+
+                    <h2>Colaboradores Cadastrados</h2>
+                    <div class="filtros-container">
+                        <div class="filtro-grupo">
+                            <label for="filtro-colab-cargo">Cargo</label>
+                            <select id="filtro-colab-cargo">
+                                <option value="">Todos</option>
+                                <option value="Assessor">Assessor</option>
+                                <option value="Diretor">Diretor</option>
+                                <option value="Vice Presidente">Vice Presidente</option>
+                                <option value="Presidente">Presidente</option>
+                            </select>
+                        </div>
+                        <div class="filtro-grupo">
+                            <label for="filtro-colab-projeto">Projeto</label>
+                            <select id="filtro-colab-projeto">
+                                <option value="">Todos</option>
+                            </select>
+                        </div>
+                        <div class="filtro-grupo">
+                            <label for="filtro-colab-setor">Setor</label>
+                            <select id="filtro-colab-setor">
+                                <option value="">Todos</option>
+                                <option value="Comunicação">Comunicação</option>
+                                <option value="Geral">Geral</option>
+                                <option value="Qualidade">Qualidade</option>
+                                <option value="Recursos Humanos">Recursos Humanos</option>
+                            </select>
+                        </div>
+                        <div class="filtro-grupo">
+                            <label for="filtro-colab-ano">Ano de Admissão</label>
+                            <input type="text" id="filtro-colab-ano" placeholder="Ex: 2024">
+                        </div>
+                        <button onclick="filtrarColaboradores()">Filtrar</button>
+                        <button class="secondary" onclick="limparFiltrosColaboradores()">Limpar</button>
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Cargo</th>
+                                <th>Projeto</th>
+                                <th>Setor</th>
+                                <th>Admissão</th>
+                                <th class="col-acoes admin-only">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela-colaboradores-corpo"></tbody>
+                    </table>
+                </section>
+
+                <section id="parceiros" class="page">
+                    <div class="page-header">
+                        <h1>Gestão de Instituições Parceiras</h1>
+                        <button class="export" onclick="exportarParceirosCSV()">Exportar .CSV</button>
+                    </div>
+                    <button class="admin-only" onclick="prepararNovo('form-parceiro')">Adicionar Nova Instituição</button>
+
+                    <form id="form-parceiro" class="form-section admin-only" style="display: none;">
+                        <h2 id="form-parceiro-titulo">Cadastrar Instituição Parceira</h2>
+                        <input type="hidden" id="parc-edit-id">
+                        <div class="form-group">
+                            <label for="parc-nome">Nome da Instituição</label>
+                            <input type="text" id="parc-nome" placeholder="Ex: Prefeitura de Viçosa" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="parc-tipo">Tipo de Instituição</label>
+                            <select id="parc-tipo" required>
+                                <option value="" disabled selected>Selecione um tipo</option>
+                                <option value="Empresa">Empresa</option>
+                                <option value="Universidade">Universidade</option>
+                                <option value="Comunidade">Comunidade</option>
+                                <option value="ONG Parceira">ONG Parceira</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="parc-contato-nome">Pessoa de Contato (Nome)</label>
+                            <input type="text" id="parc-contato-nome">
+                        </div>
+                        <div class="form-group">
+                            <label for="parc-objetivo">Objetivo do Relacionamento</label>
+                            <input type="text" id="parc-objetivo" placeholder="Ex: Apoio financeiro, Parceria técnica">
+                        </div>
+                        <div class="form-group">
+                            <label for="parc-status">Status Atual</label>
+                            <select id="parc-status" required>
+                                <option value="Ativo">Ativo</option>
+                                <option value="Em Negociação">Em Negociação</option>
+                                <option value="Finalizado">Finalizado</option>
+                            </select>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit">Salvar Novo</button>
+                            <button type="button" class="secondary" onclick="cancelarEdicao('form-parceiro')">Cancelar</button>
+                        </div>
+                    </form>
+                    
+                    <h2>Parceiros Cadastrados</h2>
+                    <div class="filtros-container">
+                        <div class="filtro-grupo">
+                            <label for="filtro-parc-tipo">Tipo</label>
+                            <select id="filtro-parc-tipo">
+                                <option value="">Todos</option>
+                                <option value="Empresa">Empresa</option>
+                                <option value="Universidade">Universidade</option>
+                                <option value="Comunidade">Comunidade</option>
+                                <option value="ONG Parceira">ONG Parceira</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="filtro-grupo">
+                            <label for="filtro-parc-status">Status</label>
+                            <select id="filtro-parc-status">
+                                <option value="">Todos</option>
+                                <option value="Ativo">Ativo</option>
+                                <option value="Em Negociação">Em Negociação</option>
+                                <option value="Finalizado">Finalizado</option>
+                            </select>
+                        </div>
+                        <button onclick="filtrarParceiros()">Filtrar</button>
+                        <button class="secondary" onclick="limparFiltrosParceiros()">Limpar</button>
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Instituição</th>
+                                <th>Tipo</th>
+                                <th>Contato</th>
+                                <th>Objetivo</th>
+                                <th>Status</th>
+                                <th class="col-acoes admin-only">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela-parceiros-corpo"></tbody>
+                    </table>
+                </section>
+
+                <section id="projetos" class="page">
+                     <div class="page-header">
+                        <h1>Histórico de Projetos e Eventos</h1>
+                        <button class="export" onclick="exportarProjetosCSV()">Exportar .CSV</button>
+                    </div>
+                    <button class="admin-only" onclick="prepararNovo('form-projeto')">Registrar Novo Projeto/Evento</button>
+
+                    <form id="form-projeto" class="form-section admin-only" style="display: none;">
+                        <h2 id="form-projeto-titulo">Cadastrar Projeto/Evento</h2>
+                        <input type="hidden" id="proj-edit-id">
+                        <div class="form-group">
+                            <label for="proj-nome">Nome do Projeto/Evento</label>
+                            <input type="text" id="proj-nome" placeholder="Ex: PROCAP Turma 2, AMANA Bairro Y" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="proj-periodo">Período de Execução</label>
+                            <input type="text" id="proj-periodo" placeholder="Ex: 2024/1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="proj-responsaveis">Responsáveis (Líderes)</label>
+                            <input type="text" id="proj-responsaveis" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="proj-resultados">Resultados (Descritivo)</label>
+                            <textarea id="proj-resultados" placeholder="Descreva os principais impactos, aprendizados..."></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit">Salvar Novo</button>
+                            <button type="button" class="secondary" onclick="cancelarEdicao('form-projeto')">Cancelar</button>
+                        </div>
+                    </form>
+
+                    <h2>Projetos Registrados</h2>
+                    <div class="filtros-container">
+                        <div class="filtro-grupo">
+                            <label for="filtro-proj-periodo">Período</label>
+                            <select id="filtro-proj-periodo">
+                                <option value="">Todos</option>
+                            </select>
+                        </div>
+                        <div class="filtro-grupo">
+                            <label for="filtro-proj-projeto">Projeto</label>
+                            <select id="filtro-proj-projeto">
+                                <option value="">Todos</option>
+                            </select>
+                        </div>
+                        <button onclick="filtrarProjetos()">Filtrar</button>
+                        <button class="secondary" onclick="limparFiltrosProjetos()">Limpar</button>
+                    </div>
+
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Projeto</th>
+                                <th>Período</th>
+                                <th>Responsáveis</th>
+                                <th>Resultados (Resumo)</th>
+                                <th class="col-acoes admin-only">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela-projetos-corpo"></tbody>
+                    </table>
+                </section>
+
+                <section id="indicadores" class="page">
+                    <div class="page-header">
+                        <h1>Gestão de Indicadores</h1>
+                        <button class="export" onclick="exportarIndicadoresCSV()">Exportar .CSV</button>
+                    </div>
+
+                    <button class="admin-only" onclick="prepararNovo('form-indicador')">Registrar Novo Indicador</button>
+
+                    <form id="form-indicador" class="form-section admin-only" style="display: none;">
+                        <h2 id="form-indicador-titulo">Registrar Indicador</h2>
+                        <input type="hidden" id="ind-edit-id">
+                        <div class="form-group">
+                            <label for="ind-projeto-select">Selecionar Projeto/Evento</label>
+                            <select id="ind-projeto-select" required>
+                                <option value="" disabled selected>Selecione um projeto</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="ind-periodo">Período de Referência</label>
+                            <input type="text" id="ind-periodo" placeholder="Ex: 2024/10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="ind-tipo">Tipo de Indicador</label>
+                            <select id="ind-tipo" required>
+                                <option value="" disabled selected>Selecione um tipo</option>
+                                <option value="Engajamento (Nº de inscritos, participantes)">Engajamento (Nº de inscritos, participantes)</option>
+                                <option value="Custos (R$)">Custos (R$)</option>
+                                <option value="Impacto Social (Nº de beneficiários diretos)">Impacto Social (Nº de beneficiários diretos)</option>
+                                <option value="Avaliação (Nota média de feedback)">Avaliação (Nota média de feedback)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="ind-valor">Valor Real</label>
+                            <input type="number" step="any" id="ind-valor" placeholder="Insira o valor numérico" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="ind-meta">Meta do Indicador</label>
+                            <input type="number" step="any" id="ind-meta" placeholder="Insira o valor da meta" required>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit">Salvar Novo</button>
+                            <button type="button" class="secondary" onclick="cancelarEdicao('form-indicador')">Cancelar</button>
+                        </div>
+                    </form>
+
+                    <h2 style="margin-top: 30px;">Indicadores Registrados</h2>
+                    <div class="filtros-container">
+                        <div class="filtro-grupo">
+                            <label for="filtro-ind-projeto">Projeto</label>
+                            <select id="filtro-ind-projeto">
+                                <option value="">Todos</option>
+                            </select>
+                        </div>
+                        <div class="filtro-grupo">
+                            <label for="filtro-ind-periodo">Período</label>
+                            <select id="filtro-ind-periodo">
+                                <option value="">Todos</option>
+                            </select>
+                        </div>
+                        <button onclick="filtrarIndicadores()">Filtrar</button>
+                        <button class="secondary" onclick="limparFiltrosIndicadores()">Limpar</button>
+                    </div>
+
+                    <div id="indicadores-por-projeto-container">
+                        </div>
+
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

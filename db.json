@@ -1,0 +1,1389 @@
+{
+    "colaboradores": [
+        {
+            "nome": "Ryan Cunha",
+            "cargo": "Presidente",
+            "projeto": "AMANA",
+            "setor": "Geral",
+            "admissao": "2024-03-01",
+            "id": 1678886401000
+        },
+        {
+            "nome": "Rodrigo de Souza Salinas",
+            "cargo": "Presidente",
+            "projeto": "AÇÕES SOCIAIS",
+            "setor": "Geral",
+            "admissao": "2024-03-01",
+            "id": 1678886402000
+        },
+        {
+            "nome": "Matheus",
+            "cargo": "Assessor",
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "setor": "Geral",
+            "admissao": "2025-05-05",
+            "id": 1761270158137
+        },
+        {
+            "nome": "Jorge",
+            "cargo": "Assessor",
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "setor": "Geral",
+            "admissao": "2025-05-05",
+            "id": 1761270199135
+        },
+        {
+            "nome": "Vitor",
+            "cargo": "Diretor",
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "setor": "Geral",
+            "admissao": "2025-05-05",
+            "id": 1761270216392
+        }
+    ],
+    "parceiros": [
+        {
+            "instituicao": "Prefeitura de Viçosa",
+            "tipo": "Outro",
+            "contato": "Secretaria de Ação Social",
+            "objetivo": "Apoio em Ações Sociais",
+            "status": "Ativo",
+            "id": 1678886501000
+        },
+        {
+            "instituicao": "Empresa de Materiais Construção",
+            "tipo": "Empresa",
+            "contato": "Gerente Comercial",
+            "objetivo": "Fornecimento de materiais",
+            "status": "Ativo",
+            "id": 1678886502000
+        }
+    ],
+    "projetos": [
+        {
+            "nome": "AÇÕES SOCIAIS",
+            "periodo": "2025/2",
+            "responsaveis": "Ryan",
+            "resultados": "Execução de campanhas e eventos comunitários.",
+            "id": 1729731601001
+        },
+        {
+            "nome": "AMANA",
+            "periodo": "2025/2",
+            "responsaveis": "Rodrigo",
+            "resultados": "Implementação de soluções hídricas sustentáveis.",
+            "id": 1729731601002
+        },
+        {
+            "nome": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/2",
+            "responsaveis": "Matheus",
+            "resultados": "Capacitação profissional em reparos domésticos.",
+            "id": 1729731601003
+        },
+        {
+            "nome": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/2",
+            "responsaveis": "Jorge",
+            "resultados": "Capacitação profissional em produção e manipulação de alimentos.",
+            "id": 1729731601004
+        },
+        {
+            "nome": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/2",
+            "responsaveis": "Vitor",
+            "resultados": "Melhorias de infraestrutura em comunidades.",
+            "id": 1729731601005
+        }
+    ],
+    "indicadores": [
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 50,
+            "id": 1729731700101,
+            "meta": 60.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/1",
+            "tipo": "Custos (R$)",
+            "valor": 200.5,
+            "id": 1729731700102,
+            "meta": 240.6
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 100,
+            "id": 1729731700103,
+            "meta": 120.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.0,
+            "id": 1729731700104,
+            "meta": 9.6
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 65,
+            "id": 1729731700201,
+            "meta": 78.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/2",
+            "tipo": "Custos (R$)",
+            "valor": 250.0,
+            "id": 1729731700202,
+            "meta": 300.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 120,
+            "id": 1729731700203,
+            "meta": 144.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2022/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.2,
+            "id": 1729731700204,
+            "meta": 9.84
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 70,
+            "id": 1729731700301,
+            "meta": 84.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/1",
+            "tipo": "Custos (R$)",
+            "valor": 280.75,
+            "id": 1729731700302,
+            "meta": 336.9
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 130,
+            "id": 1729731700303,
+            "meta": 156.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.5,
+            "id": 1729731700304,
+            "meta": 10.2
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 80,
+            "id": 1729731700401,
+            "meta": 96.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/2",
+            "tipo": "Custos (R$)",
+            "valor": 300.0,
+            "id": 1729731700402,
+            "meta": 360.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 150,
+            "id": 1729731700403,
+            "meta": 180.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2023/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.8,
+            "id": 1729731700404,
+            "meta": 10.56
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 90,
+            "id": 1729731700501,
+            "meta": 108.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/1",
+            "tipo": "Custos (R$)",
+            "valor": 320.5,
+            "id": 1729731700502,
+            "meta": 384.6
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 160,
+            "id": 1729731700503,
+            "meta": 192.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.0,
+            "id": 1729731700504,
+            "meta": 10.8
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 100,
+            "id": 1729731700601,
+            "meta": 120.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/2",
+            "tipo": "Custos (R$)",
+            "valor": 350.0,
+            "id": 1729731700602,
+            "meta": 420.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 180,
+            "id": 1729731700603,
+            "meta": 216.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2024/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.1,
+            "id": 1729731700604,
+            "meta": 10.92
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 110,
+            "id": 1729731700701,
+            "meta": 132.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/1",
+            "tipo": "Custos (R$)",
+            "valor": 380.25,
+            "id": 1729731700702,
+            "meta": 456.3
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 190,
+            "id": 1729731700703,
+            "meta": 228.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.3,
+            "id": 1729731700704,
+            "meta": 11.16
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 120,
+            "id": 1729731700801,
+            "meta": 144.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/2",
+            "tipo": "Custos (R$)",
+            "valor": 400.0,
+            "id": 1729731700802,
+            "meta": 480.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 200,
+            "id": 1729731700803,
+            "meta": 240.0
+        },
+        {
+            "projeto": "AÇÕES SOCIAIS",
+            "periodo": "2025/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.5,
+            "id": 1729731700804,
+            "meta": 11.4
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 5,
+            "id": 1729731701101,
+            "meta": 6.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/1",
+            "tipo": "Custos (R$)",
+            "valor": 1500.0,
+            "id": 1729731701102,
+            "meta": 1800.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 20,
+            "id": 1729731701103,
+            "meta": 24.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.0,
+            "id": 1729731701104,
+            "meta": 10.8
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 6,
+            "id": 1729731701201,
+            "meta": 7.2
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/2",
+            "tipo": "Custos (R$)",
+            "valor": 1650.5,
+            "id": 1729731701202,
+            "meta": 1980.6
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 25,
+            "id": 1729731701203,
+            "meta": 30.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2022/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.1,
+            "id": 1729731701204,
+            "meta": 10.92
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 7,
+            "id": 1729731701301,
+            "meta": 8.4
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/1",
+            "tipo": "Custos (R$)",
+            "valor": 1700.0,
+            "id": 1729731701302,
+            "meta": 2040.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 30,
+            "id": 1729731701303,
+            "meta": 36.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.2,
+            "id": 1729731701304,
+            "meta": 11.04
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 8,
+            "id": 1729731701401,
+            "meta": 9.6
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/2",
+            "tipo": "Custos (R$)",
+            "valor": 1800.75,
+            "id": 1729731701402,
+            "meta": 2160.9
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 35,
+            "id": 1729731701403,
+            "meta": 42.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2023/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.3,
+            "id": 1729731701404,
+            "meta": 11.16
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 9,
+            "id": 1729731701501,
+            "meta": 10.8
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/1",
+            "tipo": "Custos (R$)",
+            "valor": 1950.0,
+            "id": 1729731701502,
+            "meta": 2340.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 40,
+            "id": 1729731701503,
+            "meta": 48.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.4,
+            "id": 1729731701504,
+            "meta": 11.28
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 10,
+            "id": 1729731701601,
+            "meta": 12.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/2",
+            "tipo": "Custos (R$)",
+            "valor": 2000.5,
+            "id": 1729731701602,
+            "meta": 2400.6
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 45,
+            "id": 1729731701603,
+            "meta": 54.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2024/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.5,
+            "id": 1729731701604,
+            "meta": 11.4
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 11,
+            "id": 1729731701701,
+            "meta": 13.2
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/1",
+            "tipo": "Custos (R$)",
+            "valor": 2100.0,
+            "id": 1729731701702,
+            "meta": 2520.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 50,
+            "id": 1729731701703,
+            "meta": 60.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.6,
+            "id": 1729731701704,
+            "meta": 11.52
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 12,
+            "id": 1729731701801,
+            "meta": 14.4
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/2",
+            "tipo": "Custos (R$)",
+            "valor": 2200.25,
+            "id": 1729731701802,
+            "meta": 2640.3
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 55,
+            "id": 1729731701803,
+            "meta": 66.0
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2025/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.7,
+            "id": 1729731701804,
+            "meta": 11.64
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 15,
+            "id": 1729731702101,
+            "meta": 18.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/1",
+            "tipo": "Custos (R$)",
+            "valor": 400.0,
+            "id": 1729731702102,
+            "meta": 480.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 15,
+            "id": 1729731702103,
+            "meta": 18.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 7.5,
+            "id": 1729731702104,
+            "meta": 9.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 18,
+            "id": 1729731702201,
+            "meta": 21.6
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/2",
+            "tipo": "Custos (R$)",
+            "valor": 450.5,
+            "id": 1729731702202,
+            "meta": 540.6
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 18,
+            "id": 1729731702203,
+            "meta": 21.6
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2022/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 7.8,
+            "id": 1729731702204,
+            "meta": 9.36
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 20,
+            "id": 1729731702301,
+            "meta": 24.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/1",
+            "tipo": "Custos (R$)",
+            "valor": 480.0,
+            "id": 1729731702302,
+            "meta": 576.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 20,
+            "id": 1729731702303,
+            "meta": 24.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.0,
+            "id": 1729731702304,
+            "meta": 9.6
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 22,
+            "id": 1729731702401,
+            "meta": 26.4
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/2",
+            "tipo": "Custos (R$)",
+            "valor": 500.25,
+            "id": 1729731702402,
+            "meta": 600.3
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 22,
+            "id": 1729731702403,
+            "meta": 26.4
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2023/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.1,
+            "id": 1729731702404,
+            "meta": 9.72
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 25,
+            "id": 1729731702501,
+            "meta": 30.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/1",
+            "tipo": "Custos (R$)",
+            "valor": 530.0,
+            "id": 1729731702502,
+            "meta": 636.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 25,
+            "id": 1729731702503,
+            "meta": 30.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.3,
+            "id": 1729731702504,
+            "meta": 9.96
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 28,
+            "id": 1729731702601,
+            "meta": 33.6
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/2",
+            "tipo": "Custos (R$)",
+            "valor": 550.75,
+            "id": 1729731702602,
+            "meta": 660.9
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 28,
+            "id": 1729731702603,
+            "meta": 33.6
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2024/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.5,
+            "id": 1729731702604,
+            "meta": 10.2
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 30,
+            "id": 1729731702701,
+            "meta": 36.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/1",
+            "tipo": "Custos (R$)",
+            "valor": 580.0,
+            "id": 1729731702702,
+            "meta": 696.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 30,
+            "id": 1729731702703,
+            "meta": 36.0
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.6,
+            "id": 1729731702704,
+            "meta": 10.32
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 32,
+            "id": 1729731702801,
+            "meta": 38.4
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/2",
+            "tipo": "Custos (R$)",
+            "valor": 600.5,
+            "id": 1729731702802,
+            "meta": 720.6
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 32,
+            "id": 1729731702803,
+            "meta": 38.4
+        },
+        {
+            "projeto": "PROCAP - PEQUENOS REPAROS",
+            "periodo": "2025/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.7,
+            "id": 1729731702804,
+            "meta": 10.44
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 20,
+            "id": 1729731703101,
+            "meta": 24.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/1",
+            "tipo": "Custos (R$)",
+            "valor": 600.0,
+            "id": 1729731703102,
+            "meta": 720.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 20,
+            "id": 1729731703103,
+            "meta": 24.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.1,
+            "id": 1729731703104,
+            "meta": 9.72
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 24,
+            "id": 1729731703201,
+            "meta": 28.8
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/2",
+            "tipo": "Custos (R$)",
+            "valor": 650.25,
+            "id": 1729731703202,
+            "meta": 780.3
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 24,
+            "id": 1729731703203,
+            "meta": 28.8
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2022/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.3,
+            "id": 1729731703204,
+            "meta": 9.96
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 26,
+            "id": 1729731703301,
+            "meta": 31.2
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/1",
+            "tipo": "Custos (R$)",
+            "valor": 680.0,
+            "id": 1729731703302,
+            "meta": 816.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 26,
+            "id": 1729731703303,
+            "meta": 31.2
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.4,
+            "id": 1729731703304,
+            "meta": 10.08
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 28,
+            "id": 1729731703401,
+            "meta": 33.6
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/2",
+            "tipo": "Custos (R$)",
+            "valor": 700.5,
+            "id": 1729731703402,
+            "meta": 840.6
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 28,
+            "id": 1729731703403,
+            "meta": 33.6
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2023/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.6,
+            "id": 1729731703404,
+            "meta": 10.32
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 30,
+            "id": 1729731703501,
+            "meta": 36.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/1",
+            "tipo": "Custos (R$)",
+            "valor": 730.0,
+            "id": 1729731703502,
+            "meta": 876.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 30,
+            "id": 1729731703503,
+            "meta": 36.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.7,
+            "id": 1729731703504,
+            "meta": 10.44
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 32,
+            "id": 1729731703601,
+            "meta": 38.4
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/2",
+            "tipo": "Custos (R$)",
+            "valor": 750.75,
+            "id": 1729731703602,
+            "meta": 900.9
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 32,
+            "id": 1729731703603,
+            "meta": 38.4
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2024/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.9,
+            "id": 1729731703604,
+            "meta": 10.68
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 35,
+            "id": 1729731703701,
+            "meta": 42.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/1",
+            "tipo": "Custos (R$)",
+            "valor": 780.0,
+            "id": 1729731703702,
+            "meta": 936.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 35,
+            "id": 1729731703703,
+            "meta": 42.0
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.0,
+            "id": 1729731703704,
+            "meta": 10.8
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 38,
+            "id": 1729731703801,
+            "meta": 45.6
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/2",
+            "tipo": "Custos (R$)",
+            "valor": 800.5,
+            "id": 1729731703802,
+            "meta": 960.6
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 38,
+            "id": 1729731703803,
+            "meta": 45.6
+        },
+        {
+            "projeto": "PROCAP - PRODUÇÃO DE ALIMENTOS",
+            "periodo": "2025/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.2,
+            "id": 1729731703804,
+            "meta": 11.04
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 8,
+            "id": 1729731704101,
+            "meta": 9.6
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/1",
+            "tipo": "Custos (R$)",
+            "valor": 3000.0,
+            "id": 1729731704102,
+            "meta": 3600.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 50,
+            "id": 1729731704103,
+            "meta": 60.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.8,
+            "id": 1729731704104,
+            "meta": 10.56
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 10,
+            "id": 1729731704201,
+            "meta": 12.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/2",
+            "tipo": "Custos (R$)",
+            "valor": 3200.75,
+            "id": 1729731704202,
+            "meta": 3840.9
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 60,
+            "id": 1729731704203,
+            "meta": 72.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2022/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 8.9,
+            "id": 1729731704204,
+            "meta": 10.68
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 11,
+            "id": 1729731704301,
+            "meta": 13.2
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/1",
+            "tipo": "Custos (R$)",
+            "valor": 3350.0,
+            "id": 1729731704302,
+            "meta": 4020.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 65,
+            "id": 1729731704303,
+            "meta": 78.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.0,
+            "id": 1729731704304,
+            "meta": 10.8
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 12,
+            "id": 1729731704401,
+            "meta": 14.4
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/2",
+            "tipo": "Custos (R$)",
+            "valor": 3500.5,
+            "id": 1729731704402,
+            "meta": 4200.6
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 70,
+            "id": 1729731704403,
+            "meta": 84.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2023/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.1,
+            "id": 1729731704404,
+            "meta": 10.92
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 14,
+            "id": 1729731704501,
+            "meta": 16.8
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/1",
+            "tipo": "Custos (R$)",
+            "valor": 3700.0,
+            "id": 1729731704502,
+            "meta": 4440.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 75,
+            "id": 1729731704503,
+            "meta": 90.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.2,
+            "id": 1729731704504,
+            "meta": 11.04
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 15,
+            "id": 1729731704601,
+            "meta": 18.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/2",
+            "tipo": "Custos (R$)",
+            "valor": 3850.25,
+            "id": 1729731704602,
+            "meta": 4620.3
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 80,
+            "id": 1729731704603,
+            "meta": 96.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2024/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.3,
+            "id": 1729731704604,
+            "meta": 11.16
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/1",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 16,
+            "id": 1729731704701,
+            "meta": 19.2
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/1",
+            "tipo": "Custos (R$)",
+            "valor": 4000.0,
+            "id": 1729731704702,
+            "meta": 4800.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/1",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 85,
+            "id": 1729731704703,
+            "meta": 102.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/1",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.4,
+            "id": 1729731704704,
+            "meta": 11.28
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/2",
+            "tipo": "Engajamento (Nº de inscritos, participantes)",
+            "valor": 18,
+            "id": 1729731704801,
+            "meta": 21.6
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/2",
+            "tipo": "Custos (R$)",
+            "valor": 4200.5,
+            "id": 1729731704802,
+            "meta": 5040.6
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/2",
+            "tipo": "Impacto Social (Nº de beneficiários diretos)",
+            "valor": 90,
+            "id": 1729731704803,
+            "meta": 108.0
+        },
+        {
+            "projeto": "PROGRAMA DE INFRAESTRUTURA",
+            "periodo": "2025/2",
+            "tipo": "Avaliação (Nota média de feedback)",
+            "valor": 9.5,
+            "id": 1729731704804,
+            "meta": 11.4
+        },
+        {
+            "projeto": "AMANA",
+            "periodo": "2026/1",
+            "tipo": "Custos (R$)",
+            "valor": 5000.0,
+            "id": 1761329885030,
+            "meta": 6000.0
+        }
+    ]
+}
